@@ -3,8 +3,7 @@ pandas>=2.2
 altair>=5.2
 folium>=0.15
 streamlit-folium>=0.20
-earthengine-api==1.6.11
+earthengine-api==1.7.57
 google-auth>=2.20
 google-api-python-client>=2.100
-protobuf==3.20.3
 setuptools>=68
